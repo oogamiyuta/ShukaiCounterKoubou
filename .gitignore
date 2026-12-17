@@ -1,0 +1,7 @@
+bin/
+obj/
+publish/
+selftest-output/
+Installer/Output/
+.vs/
+*.user
