@@ -198,8 +198,12 @@ Public Class MainFormBase
         rightPanel.Controls.Add(layout)
         split.Panel2.Controls.Add(rightPanel)
 
+        Dim adItems = HouseAds.CommonItems()
+        adItems.Insert(0, New HouseAdItem("有料版ではカウンター無制限・HTMLオーバーレイ・履歴CSV・プロファイルが使えます(980円・買い切り・広告なし) BOOTHで見る", "https://yuta-vtuber.booth.pm/"))
+        Dim adBanner As New HouseAdBanner(adItems)
         Controls.Add(split)
         Controls.Add(_status)
+        Controls.Add(adBanner)
         Controls.Add(toolbar)
         Controls.Add(note)
         AddHandler Shown, Sub(s, e)
